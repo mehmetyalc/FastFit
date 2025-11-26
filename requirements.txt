@@ -1,8 +1,7 @@
 torch
 torchvision
-diffusers 
-transformers 
-gradio
+diffusers
+transformers
 accelerate
 opencv-python
 scikit-image
@@ -21,3 +20,8 @@ clean-fid
 torchmetrics
 tqdm
 prettytable
+fastapi
+uvicorn
+python-multipart
+PyJWT
+python-dotenv

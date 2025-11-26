@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  fastfit:
+    build: .
+    ports:
+      - "80:8000"
+    environment:
+      - SUPABASE_JWT_SECRET=your_supabase_jwt_secret_goes_here
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
